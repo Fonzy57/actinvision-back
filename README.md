@@ -25,7 +25,7 @@ node -v
 ### 1. Clone repository
 
 ```bash
-git clone https://github.com/Fonzy57/ActinVision-BACK.git
+git clone https://github.com/Fonzy57/actinvision-back.git
 ```
  
 ### 2. Install dependencies
