@@ -53,3 +53,5 @@ Lorsque je travaille sur cette branche pour la nouvelle fonctionnalité il faut 
 Une fois que mon code est fonctionnel je fais une pull request sur le repo et mon collègue fait une code review. S'il y a des commentaires je fais les changements demandés et je push de nouveau sur ma branche. Lorsque tout est validé on peut merge la branche `feature/new-filter` dans `develop` et vérifier que tout fonctionne bien en staging.
 
 Si tout est bon, et validé aussi par le client, à ce moment on peut merge `develop` dans `main`. Il faudra bien penser à changer le readme ainsi que le Changelog en précisant ce qui a été ajouté (et le numéro de version).
+
+Note : Pour les projets Front et Back de cet exercice, j'ai utilisé un seul commit. Je n'ai donc pas appliqué le principe de commit atomique décrit ci-dessus. Cette pratique prend tout son sens sur un projet suivi dans la durée, où l'historique a son importance.
